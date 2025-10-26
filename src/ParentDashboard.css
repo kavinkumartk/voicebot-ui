@@ -1,0 +1,185 @@
+/* ---------------- GLOBAL STYLES ---------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.dashboard-body {
+  background: linear-gradient(135deg, #1b1e3c, #2b2f4c, #1a1a2f);
+  min-height: 100vh;
+  color: #f1f1f1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------------- HEADER ---------------- */
+.dashboard-header {
+  position: sticky;
+  top: 0;
+  background: rgba(40, 40, 70, 0.7);
+  backdrop-filter: blur(12px);
+  color: #fff;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+}
+
+.dashboard-header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #00e5ff, #9c27b0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+
+.logout-button {
+  background: linear-gradient(135deg, #ff4b2b, #ff416c);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(255, 65, 108, 0.4);
+}
+.logout-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(255, 65, 108, 0.6);
+}
+
+/* ---------------- MAIN CONTENT ---------------- */
+.dashboard-main {
+  padding: 50px 80px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.dashboard-main h2 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: #00e5ff;
+  border-bottom: 2px solid rgba(0, 229, 255, 0.3);
+  display: inline-block;
+  padding-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+/* ---------------- STUDENT CARDS ---------------- */
+.student-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.student-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+  padding: 25px 30px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 229, 255, 0.2);
+}
+
+.student-card h3 {
+  font-size: 1.4rem;
+  color: #00e5ff;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.student-card p {
+  color: #ccc;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.student-details {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 15px;
+  text-align: center;
+}
+
+.detail-item {
+  font-size: 1rem;
+}
+.detail-item strong {
+  display: block;
+  color: #aaa;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+}
+.detail-item.fees {
+  color: #ff6f61;
+  font-weight: 600;
+}
+
+/* ---------------- VOICEBOT SECTION ---------------- */
+.voicebot-container {
+  margin-top: 50px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.voicebot-container h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #00e5ff;
+}
+
+.voicebot-container p {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.voice-button {
+  background: linear-gradient(135deg, #6a5acd, #00bcd4);
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 188, 212, 0.4);
+}
+.voice-button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #5c4bcf, #00a3c2);
+}
+
+.voice-status {
+  margin-top: 15px;
+  color: #aaa;
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+/* ---------------- LOADING ---------------- */
+.dashboard-loading {
+  text-align: center;
+  padding-top: 100px;
+  font-size: 1.5rem;
+  color: #00e5ff;
+}
